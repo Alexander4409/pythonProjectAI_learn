@@ -10,6 +10,8 @@
 
 import pandas as pd
 import statistics
+import numpy as np
+
 
 data = pd.read_csv("data.csv", delimiter = ";")
 print("текущее состояние:")
@@ -42,15 +44,20 @@ def read_and_write ():
 
 mean_values = 0
 def analytics():
+    ratings_median_values = []
     for i in range(len(data)):
-        ratings_median_values = []
         ratings_median_values.append(data.iloc[i, 3])
     global mean_values
     for i in range(len(data)):
         mean_values += data.iloc[i, 3]
 
     print(f"среднее значение - {mean_values / len(data)}")
-    print(ratings_median_values)
+    print( np.median(ratings_median_values))
+
+
+
+analytics()
+
 
 user ID;user name;age;ratings
 1111;Tom;11;10
