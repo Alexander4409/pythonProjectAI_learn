@@ -52,6 +52,19 @@ def analytics():
     print(f"среднее значение - {mean_values / len(data)}")
     print(ratings_median_values)
 
+user ID;user name;age;ratings
+1111;Tom;11;10
+2222;Bob;20;24
+3333;Ivan;14;1
+4444;Amelia;19;15
+5555;Oliver;18;30
+6666;Charlotte;21;13
+7777;Liam;35;31
+8888;Ethan;56;29
+9999;Noah;12;9
+1234;Lucas;15;25
+
+
 
 
 analytics()
