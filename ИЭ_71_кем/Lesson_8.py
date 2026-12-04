@@ -28,4 +28,3 @@ def square2(num):
 
 print(square2(4))
 
-#Макар скрутить мышки
