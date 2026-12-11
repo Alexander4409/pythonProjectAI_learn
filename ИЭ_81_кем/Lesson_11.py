@@ -36,7 +36,7 @@ class Dish:
 
     def cooked(self):
         print(f"блюдо {self.name} приготовлено")
-
+#деструктор класса (вызывается при удалении объекта)
     def __del__(self):
         print(self.name, "блюдо съедено")
 
