@@ -112,6 +112,11 @@ mary = WorkingStudent('Mary', 23)
 mary.display_info()
 mary.study()
 mary.work()
+#написать код с множественным наследованием и расчетными методами
+# подумать над промежуточным проектом
+# ссылки на материал - https://docs-python.ru/tutorial/vstroennye-funktsii-interpretatora-python/funktsija-super/
+# инкапсуляция - https://metanit.com/python/tutorial/7.2.php
+super()
 
 
 
