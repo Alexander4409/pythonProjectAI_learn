@@ -44,6 +44,7 @@ class Person:
         self.__age = age
         self.company = company
 
+
 #методы класса
     @property
     def age(self):
