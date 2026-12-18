@@ -1,4 +1,42 @@
-#Инкапсуляция
+# #Инкапсуляция
+# class Person:
+# #атрибуты класса
+#     def __init__(self, name, age, company):
+#         self.__name = name
+#         self.__age = age
+#         self.company = company
+#
+# #методы класса
+#     # сеттер возраста
+#     def set_age(self, age):
+#         if 0 < age <= 130:
+#             self.__age = age
+#         else:
+#             print("Некорректный возраст")
+#     #Геттер возраста
+#     def get_age(self):
+#         return self.__age
+#
+#
+#     def info(self):
+#         print(f'Name: {self.__name}\n'
+#               f' Age: {self.__age}\n'
+#               f' Company: {self.company}')
+#
+#
+#     def say_hi(self):
+#         print(f'Привет, я {self.__name}!')
+#
+#
+# #экземпляры класса
+# bob = Person("Bob", 45, "Microsoft")
+# mary = Person("Mary", 35, "Antropic")
+#
+# bob.set_age(400)
+#
+# bob.info()
+
+# аннотации свойств
 class Person:
 #атрибуты класса
     def __init__(self, name, age, company):
@@ -7,15 +45,16 @@ class Person:
         self.company = company
 
 #методы класса
-    # сеттер возраста
-    def set_age(self, age):
+    @property
+    def age(self):
+        return self.__age
+
+    @age.setter
+    def age(self, age):
         if 0 < age <= 130:
             self.__age = age
         else:
             print("Некорректный возраст")
-    #Геттер возраста
-    def get_age(self):
-        return self.__age
 
 
     def info(self):
@@ -32,8 +71,7 @@ class Person:
 bob = Person("Bob", 45, "Microsoft")
 mary = Person("Mary", 35, "Antropic")
 
-bob.set_age(400)
+print(bob.age(70))
 
 bob.info()
-
 
