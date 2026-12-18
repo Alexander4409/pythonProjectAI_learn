@@ -9,11 +9,13 @@ class Person:
 #методы класса
     # сеттер возраста
     def set_age(self, age):
-        if 0 < age <= 100:
+        if 0 < age <= 130:
             self.__age = age
         else:
             print("Некорректный возраст")
     #Геттер возраста
+    def get_age(self):
+        return self.__age
 
 
 
@@ -31,7 +33,7 @@ class Person:
 bob = Person("Bob", 45, "Microsoft")
 mary = Person("Mary", 35, "Antropic")
 
-
+bob.set_age(400)
 
 bob.info()
 
