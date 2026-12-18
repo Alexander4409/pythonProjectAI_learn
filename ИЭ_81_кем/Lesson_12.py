@@ -18,7 +18,6 @@ class Person:
         return self.__age
 
 
-
     def info(self):
         print(f'Name: {self.__name}\n'
               f' Age: {self.__age}\n'
