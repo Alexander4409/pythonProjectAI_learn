@@ -97,6 +97,21 @@ class Student(Person):
     def study(self):
         print(f'{self.name},is studying')
 
-tom = Student('Tom', 18)
-tom.display_info()
-tom.study()
+class Employee(Person):
+
+    def work(self):
+        print(f'{self.name},is working')
+
+
+class WorkingStudent(Employee, Student):
+    pass
+
+
+
+mary = WorkingStudent('Mary', 23)
+mary.display_info()
+mary.study()
+mary.work()
+
+
+
