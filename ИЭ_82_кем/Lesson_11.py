@@ -116,6 +116,7 @@ mary.work()
 # подумать над промежуточным проектом
 # ссылки на материал - https://docs-python.ru/tutorial/vstroennye-funktsii-interpretatora-python/funktsija-super/
 # инкапсуляция - https://metanit.com/python/tutorial/7.2.php
+# наследование - https://metanit.com/python/tutorial/7.3.php
 super()
 
 
